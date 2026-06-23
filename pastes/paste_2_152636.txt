@@ -1,0 +1,6 @@
+Observationally, disk tilt in similar systems has been linked to the disk            
+     reaching a transition radius (Suleimanov et al. 2024). Two theoretical mechanisms have been proposed to account for     
+     tilted disks: mode coupling between eccentricity and inclination instabilities (Lubow 1992), which would be             
+     sustained by the long-lived pSHs observed in J0727, and an aerodynamic "lift" force enhanced by non-circular disk       
+     geometry (Montgomery & Martin 2010). We favor mode coupling as the more natural explanation in the J0727 context,       
+     though both mechanisms remain viable.

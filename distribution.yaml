@@ -1,0 +1,18 @@
+name: binary-bot
+version: 1.0.0
+description: "Autonomous research assistant with arXiv and web tools, major in binary evolution."
+hermes_requires: ">=0.12.0"
+author: "Li Wentao"
+license: "USTC"
+
+# Tell installers which env vars the agent needs. These are checked against
+# the installer's shell and existing .env file so they don't get nagged
+# about keys they already have configured.
+env_requires:
+  - name: DEEPSEEK_API_KEY
+    description: "DEEPSEEK API key"
+    required: true
+  - name: XIAOMI_API_KEY
+    description: "XIAOMI API key for Multimodal"
+    required: true
+    default: ""
