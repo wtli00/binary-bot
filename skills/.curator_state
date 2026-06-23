@@ -1,0 +1,9 @@
+{
+  "last_report_path": "/Users/li/.hermes/profiles/cv/logs/curator/20260622-144933",
+  "last_run_at": "2026-06-22T14:49:33.128848+00:00",
+  "last_run_duration_seconds": 21.320155,
+  "last_run_summary": "auto: no changes; llm: ## Consolidation pass complete — no clusters found\n\n**Candidate set**: 1 agent-created skill (`astrophysics-wiki`).\n\n**Analysis**: With a single candidate, there are no prefix clusters to form, no narrow siblings to absorb, and no consolida…",
+  "last_run_summary_shown_at": null,
+  "paused": false,
+  "run_count": 6
+}
